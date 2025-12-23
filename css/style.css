@@ -1,0 +1,314 @@
+/*font family link*/
+ @font-face{
+ 	src: url(../font/poppins/poppins-bold.ttf);
+ 	font-family:poppins-bold;
+ }
+  @font-face{
+ 	src: url(../font/poppins/poppins-medium.ttf);
+ 	 font-family:poppins-medium;
+ }
+  @font-face{
+ 	src: url(../font/poppins/poppins-regular.ttf);
+ 	font-family:poppins-regular;
+ }
+ @font-face{
+ 	src: url(../font/work_sans/static/worksans-medium.ttf);
+ 	font-family:worksans-medium;
+ }
+ @font-face{
+ 	src: url(../font/work_sans/static/worksans-semibold.ttf);
+ 	font-family:worksans-semibold;
+ }
+/*common css start*/
+ :root{
+    --popb:poppins-bold;
+    --popm:poppins-medium;
+    --popr:poppins-regular;
+    --sanm:worksans-medium;
+    --sansb:worksans-semibold;
+    --l_blue:#C0D0FF;
+    --blue:#2558EB;
+    --graw:#555555;
+    --white:#FFFFFF;
+ }
+  body{
+   font-family: var(--popm);
+   color: var(--graw) !important;
+    padding-top:100px;
+  }
+ .c_btn{
+  padding: 16px 24px;
+  border-radius: 52px;
+ }
+ .c_btn:hover{
+   background:var(--l_blue);
+   color: var(--blue);
+ }
+ .c_btn:active{
+   background:var(--l_blue)!important;
+   color: var(--white)!important;
+ }
+ .c_img{
+  font-family: none;
+ }
+/*common css end*/ 
+
+/*header start*/
+ header{
+  background-color:var(--white);
+   padding:20px 0px;
+ }
+ .logo{
+   font-family: var(--popb);
+   font-size: 30px;
+   color:var(--blue)!important;
+ }
+ .manu{}
+ .manu li{
+   margin: 0px 20px;
+ }
+ .manu li a{
+   font-family: var(--sansb);
+ }
+ .manu li a:hover{
+   color:var(--blue);
+ }
+ .hdr_btn{}
+ .l_btn{
+   font-family:var(--popm);
+   color:var(--blue);
+   border: 1px solid var(--blue);
+ }
+ .r_btn{
+   margin-left:20px;
+   font-family:var(--popm);
+   color:var(--white);
+   background: var(--blue);
+ }
+/*header end*/
+
+/*banner start*/
+  .banner{
+    padding-top: 80px;
+    padding-bottom: 100px;
+  }
+  .bnr_text{}
+  .bnr_h1{
+   line-height: 80px; 
+   font-size: 54px;
+  }
+
+  .bnr_h1 span{
+    color: var(--blue);
+  }
+  .bnr_p{
+    padding: 15px 95px 45px;
+    font-size:16px;
+  }
+  .bnr_btn{}
+  .b_btn{
+   font-family:var(--sansb);
+   color:var(--white);
+   background: var(--blue);
+  }
+/*banner end*/
+
+/*service start*/
+ /*row1 start*/
+ .service{
+  padding-bottom:50px;
+ }
+ .srv_text{
+  padding-top: 10px;
+ }
+ .srv_h1{
+  font-size:40px;
+ }
+ .srv_h1 span{
+  color:var(--blue);
+ }
+ .srv_p{
+  padding: 10px 30px 0px;
+  font-size: 16px;
+ }
+ /*row1 end*/
+
+ /*row-2 start*/
+ .row-2{}
+ .srv2_text{
+  margin-top: 50px;
+  padding:16px;
+  background-color:var(--blue);
+  border-radius:8px;
+ }
+ .srv2_img{}
+ .srv2_img img {
+    width: 25%;
+  }
+ .srv2_h3{
+  margin: 20px 0px!important;
+  font-size:24px;
+  color:var(--white);
+ }
+ .srv2_p{
+  font-family:var(--popr);
+  color:var(--white);
+ }
+ /*row-2 end*/
+/*service end*/
+
+/*about start*/
+ .about{
+  padding-top: 30px;
+  margin-bottom: 70px;
+ }
+ .abt_text{}
+ .abt_h1{
+  font-size: 40px;
+ }
+ .abt_btn{
+  margin-top: 30px;
+  margin-bottom: 12px;
+ }
+ .ab_btn{
+  margin: 0px 15px 0px;
+  color:var(--blue);
+  padding: 8px 24px;
+  background-color:var(--l_blue);
+ }
+ .abt_p{
+  padding: 0px 35px;
+ }
+ .nd_btn{}
+/*about end*/
+
+/*question start*/
+  .question{
+    padding-top: 20px;
+    padding-bottom: 50px;
+  }
+  .qus_text{}
+  .qus_text h1{}
+  .qus{}
+  .qus_ul li{
+    list-style:none;
+  }
+  .qus_ul li a{
+    color:var(--blue);
+    margin: 45px 0px;
+    text-decoration: none;
+  }
+  .qus_ul li a img{
+    margin-left: 62%;
+  }
+  .c_p{
+    border-color:var(--blue);
+    color:var(--blue);
+  }
+/*question end*/
+
+/*Ecosystem start*/
+ .ecosystem{
+  padding-top:22px;
+  padding-bottom: 21px;
+ }
+ .eco_head{}
+ .eco_head h1{
+  font-size:40px;
+ }
+ .eco_text{
+  margin-top: 55px;
+  padding:16px;
+  background-color:#F2F5FF;
+  border-radius:8px;
+ }
+ .eco_img{
+  padding-bottom:16px;
+ }
+ .eco_img img{}
+ .eco_h1{
+  font-family:var(--popb);
+  font-size:20px;
+ }
+ .eco_p{
+  padding: 16px 0px;
+  font-family:var(--popr);
+  font-size:16px;
+  line-height: 26px;
+ }
+ .eco_btn{
+  padding-top: 16px;
+  text-align: center;
+ }
+ .ec_btn{
+  font-family:var(--sanm);
+  color:var(--white);
+  background-color:var(--blue);
+  padding:16px 195px;
+ }
+/*Ecosystem end*/
+
+/*footer_top start*/
+  .footer_top{
+    background-color:var(--blue);
+  }
+  .ft_top{
+    padding: 40px 30px;
+  }
+  .ft_h1{
+  font-family:var(--popb);
+  font-size: 32px;
+  color:var(--white);
+  line-height: 160%;
+  }
+
+  .list_1{}
+  .list_1 ul{}
+  .list_1 ul li, .list_2 ul li{
+    padding-top: 30px;
+  } 
+  .list_1 ul li a, .list_2 ul li a{
+    text-decoration: none;
+    font-family:var(--popr);
+    font-size: 16px;
+    color:var(--white);
+    line-height: 22px;
+  }
+  .from{}
+  .ft_from{}
+  .ftr_input{}
+  .ft_input{
+    border-color:var(--white);
+    background-color: var(--blue);
+    color:var(--white);
+    padding: 16px;
+  }
+  .ftr_btn{
+    padding-top: 12px;
+  }
+  .ft_btn{
+    border-radius: 8px !important;
+    background-color:var(--white);
+    color:var(--blue);
+    padding: 16px 85px;
+  }
+  .ft_manu{
+    border-top:solid 1px var(--white);
+  }
+/*footer_top end*/
+
+/*footer start*/
+  footer{
+    padding: 25px 82px;
+    background-color:var(--blue);
+  }
+  .ft_text{}
+  .ft_text p{
+    color:var(--white);
+  }
+  .ft_link{}
+  .ft_ul{}
+  .ft_ul li a i{
+    color:var(--white);
+  }
+/*footer end*/

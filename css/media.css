@@ -1,0 +1,568 @@
+/*Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+
+  body {
+    padding-top: 50px;
+  }
+
+/*header start*/
+  header {
+    padding:0px 0px;
+  }
+ .manu li {
+    margin:3px 0px;
+  }
+  .c_btn {
+    padding: 12px 24px;
+  }
+  .r_btn {
+    margin-left: 14px;
+  }
+/*header end*/
+
+/*banner start*/
+  .banner {
+    padding-top: 25px;
+    padding-bottom: 35px;
+  }
+ .bnr_h1 {
+    line-height: 30px;
+    font-size: 21px;
+  }
+  .bnr_p {
+    padding: 15px 15px 25px;
+    font-size: 14px;
+  }
+  .c_btn {
+   padding: 10px 30px;
+  }
+/*banner end*/
+
+/*service start*/
+  .service {
+    padding-bottom: 20px;
+  }
+ .srv_h1 {
+    font-size: 21px;
+  }
+  .srv_p {
+    padding: 4px 10px 0px;
+    font-size: 14px;
+  }
+  .row-2 {
+    padding-top: 25px;
+    text-align: center;
+  }
+  .srv2_img img {
+    width: 18%;
+  }
+  .srv2_h3 {
+    font-size: 21px;
+    margin: 15px 0px !important;
+  }
+  .srv2_text {
+    margin-top: 12px;
+    padding: 14px;
+  }
+/*service end*/
+
+/*about start*/
+  .about {
+  padding-top: 10px;
+  margin-bottom: 10px;
+  }
+  .abt_btn {
+    margin-top: 10px;
+    margin-bottom: 12px;
+  }
+  .ab_btn {
+    margin-top: 12px;
+    padding: 10px 78px;
+    }
+  .abt_h1 {
+    font-size: 30px;
+  }
+  .nd_btn{
+  padding: 10px 90px;
+  }
+/*about end*/
+
+/*qustion start*/
+  .question {
+  padding-top: 0px;
+  padding-bottom: 20px;
+  }
+  .qus_text h1 {
+    font-size: 21px;
+  }
+  .qus_ul li a {
+  text-align: center;
+  font-size: 14px;
+  margin: 15px 0px;
+  }
+  .c_p{
+  font-size: 14px;
+  }
+  .qus {
+    padding: 0px 20px;
+  }
+  .qus_ul li a {
+   margin: 15px 0px;
+  }
+  .qus_ul li a img {
+  width: 15px;
+  margin-left: 28%;
+  }
+/*qustion end*/
+
+/*ecosystem start*/
+ .ecosystem {
+    padding-top: 1px;
+ }
+ .eco_text {
+    text-align: center;
+    margin-top:20px;
+ }
+ .eco_img {
+    padding-bottom: 10px;
+  }
+  .eco_p {
+    padding: 10px 0px;
+    font-size: 15px;
+    line-height: 24px;
+  }
+ .eco_head h1 {
+    font-size: 26px;
+ }
+ .eco_btn {
+    padding-top: 5px;
+  }
+  .ec_btn {
+  padding: 12px 71px;
+  } 
+/*ecosystem end*/ 
+
+/*footer_top start*/
+  .from {
+    text-align: center !important;
+    padding-top: 15px;
+   }
+  .ft_top {
+    text-align: center;
+    padding: 35px 0px;
+  }
+
+  .ft_h1 {
+    padding-top: 5px;
+    font-family: var(--popb);
+  }
+  .list_1 ul {
+    padding-top: 10px;
+  }
+  .list_1 ul li, .list_2 ul li {
+    font-size: 14px;
+    padding-top: 4px;
+  } 
+  .ft_btn {
+    padding: 16px 40px;
+  }
+  .ft_input {
+    padding: 14px;
+ }
+ .ft_btn {
+    padding: 14px 87px;
+ }
+
+/*footer_top end*/
+
+/*footer start*/
+  footer {
+    padding: 10px 30px;
+    background-color: var(--blue);
+  }
+  .ft_row{
+    text-align: center;
+  }
+/*footer end*/
+}
+
+/*Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) {
+  
+   body {
+    padding-top: 60px;
+   }
+/*header start*/
+  header {
+    padding:0px 0px;
+  }
+ .manu li {
+    margin:4px 0px;
+  }
+  .c_btn {
+    padding: 12px 24px;
+  }
+  .r_btn {
+    margin-left: 14px;
+  }
+/*header end*/
+
+/*banner start*/
+  .banner {
+    padding-top: 30px;
+    padding-bottom: 42px;
+    }
+  .bnr_h1 {
+    line-height: 50px;
+    font-size: 36px;
+  }
+  .bnr_p {
+   padding: 15px 20px 30px;
+   font-size: 12px;
+  }
+/*banner end*/
+
+/*service start*/
+  .srv_h1 {
+    font-size: 36px;
+  }
+  .srv2_img img {
+    width: 20%;
+  }
+  .srv2_text {
+    text-align: center;
+    margin: 25px 80px 0px;
+   }
+/*service end*/
+
+/*about start*/
+  .about{
+  padding-top:0px;
+  margin-bottom:30px;
+  }
+  .abt_btn {
+    margin-top: 20px;
+  }
+/*about end*/
+
+/*qustion start*/
+  .question {
+    padding-top: 6px;
+    padding-bottom: 30px;
+  }
+  .qus {
+    padding: 0px 20px;
+  }
+  .qus_ul li a {
+    margin: 20px 0px;
+  }
+  .qus_ul li a img {
+  width: 20px;
+  margin-left: 15%;
+  }
+/*qustion end*/
+
+/*ecosystem start*/
+ .ecosystem {
+    padding-top: 15px;
+  }
+  .eco_text {
+    text-align: center;
+    margin-top: 30px;
+  }
+  .eco_btn {
+    padding-top: 5px;
+  }
+  .ec_btn{
+   padding: 14px 178px;
+  } 
+/*ecosystem end*/
+
+/*footer_top start*/
+  .from {
+    text-align: center !important;
+    padding-top: 15px;
+   }
+  .ft_top {
+    text-align: center;
+    padding: 35px 0px;
+  }
+
+  .ft_h1 {
+    padding-top: 5px;
+    font-family: var(--popb);
+  }
+  .list_1 ul li, .list_2 ul li {
+    font-size: 14px;
+    padding-top: 10px;
+  } 
+  .ft_btn {
+    padding: 16px 40px;
+  }
+/*footer_top end*/
+
+/*footer start*/
+  footer {
+    padding: 20px 30px;
+    background-color: var(--blue);
+  }
+/*footer end*/
+} 
+
+/*Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+  
+  body {
+    padding-top: 70px;
+   }
+  /*header start*/
+ header {
+    padding: 5px 0px!important;
+  }
+ .manu li {
+    margin:4px 0px;
+  }
+/*header end*/
+
+/*banner start*/
+ .banner {
+    padding-top: 30px;
+    padding-bottom: 60px;
+ }
+ .bnr_h1 {
+    line-height: 60px;
+    font-size: 44px;
+  }
+  .bnr_p {
+    padding: 15px 65px 35px;
+    font-size: 14px;
+  }
+/*banner end*/
+
+/*service start*/
+  .srv_text {
+    padding-top:0px;
+  }
+  .row-2 {
+  padding-top: 10px;
+  }
+  .srv2_img img {
+  width: 18%;
+  }
+  .srv2_h3 {
+  margin: 15px 0px !important;
+  }
+  .srv2_text {
+  margin-top: 25px;  
+  padding: 26px;
+  padding-bottom: 9px;
+  }
+/*service end*/
+
+/*about start*/
+  .about {
+  padding-top: 0px;
+  margin-bottom: 40px;
+  }
+  .abt_btn {
+    margin-top: 20px;
+  }
+/*about end*/
+
+/*qustion start*/
+  .question {
+    padding-top: 0px;
+    padding-bottom: 30px;
+ }
+  .qus {
+    padding: 0px 20px;
+  }
+  .qus_ul li a {
+    margin: 30px 0px;
+  }
+  .qus_ul li a img {
+  width: 20px;
+  margin-left: 38%;
+  }
+/*qustion end*/ 
+
+/*ecosystem start*/
+ .ecosystem {
+    padding-top: 15px;
+ }
+ .eco_text {
+    margin-top: 30px;
+ }
+ .ec_btn {
+    padding: 16px 271px;
+ }
+/*ecosystem end*/
+
+/*footer_top start*/
+  .list_1 ul li, .list_2 ul li {
+    padding-top: 15px;
+  }
+  .ft_btn {
+    padding: 16px 10px;
+  } 
+ /*footer_top end*/
+
+ /*footer start*/
+  footer {
+    padding: 20px 59px;
+  }
+ /*footer end*/
+}
+
+/*Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+/*banner start*/
+  .banner {
+    padding-top: 40px;
+    padding-bottom: 70px;
+   }
+  .bnr_text {
+    margin-right: 70px;
+  }
+  .bnr_h1 {
+    line-height: 55px;
+    font-size: 38px;
+   }
+  .bnr_p {
+    padding: 15px 49px 45px;
+    font-size: 13px;
+  } 
+/*banner end*/
+
+/*service start*/
+ .srv_h1 {
+  font-size: 34px;
+ }
+ .srv_p {
+    padding: 10px 3px 0px;
+    font-size: 14px;
+  }
+  .srv2_text {
+  padding: 12px;
+  padding-bottom: 1px;
+  }
+  .srv2_img img {
+    width: 20%;
+  }
+  .srv2_h3 {
+  margin: 13px 0px !important;
+  font-size: 22px;
+  }
+  .srv2_p {
+  font-size: 13px;
+  }
+/*service end*/
+
+/*about start*/
+  .about{
+  padding-top:0px;
+  margin-bottom:50px;
+  }
+/*about end*/
+
+/*qustion start*/
+  .question {
+    padding-top: 0px;
+  }
+  .qus_ul li a {
+    margin: 35px 0px;
+  }
+  .qus_ul li a img {
+    margin-left: 47%;
+  }
+/*qustion end*/
+
+/*ecosystem start*/
+  .ec_btn {
+    padding: 16px 150px;
+  }
+/*ecosystem end*/
+
+/*footer_top start*/
+   .ft_btn {
+    padding: 16px 40px !important;
+  }
+/*footer_top end*/
+
+/*footer start*/
+  footer {
+    padding:25px 51px;
+    background-color: var(--blue);
+  }
+  .ft_text p {
+    font-size: 14px;
+    color: var(--white);
+  }
+/*footer end*/
+}
+
+
+/*Extra Large devices (desktops, 1200px and up)*/
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+
+/*banner start*/
+  .banner {
+    padding-top: 60px;
+    padding-bottom: 80px;
+   }
+  .bnr_text {
+    margin-right: 70px;
+  }
+  .bnr_h1 {
+    line-height: 60px;
+    font-size: 44px;
+   }
+  .bnr_p {
+    padding: 15px 49px 45px;
+    font-size: 14px;
+  } 
+/*banner end*/
+
+/*service start*/
+  .srv2_text {
+    padding: 14px;
+    padding-bottom: 1px;
+    }
+  .srv2_img img {
+    width: 20%;
+  }
+  .srv2_h3 {
+    margin: 13px 0px !important;
+    font-size: 22px;
+    }
+/*service end*/
+
+/*about start*/
+  .about {
+    padding-top: 30px;
+    margin-bottom: 60px;
+  }
+/*about end*/
+
+/*qustion start*/
+  .question {
+    padding-top: 0px;
+  }
+  .qus_ul li a {
+    margin: 35px 0px;
+  }
+  .qus_ul li a img {
+   margin-left: 56%;
+  }
+/*qustion end*/
+
+/*footer_top start*/
+   .ft_btn {
+    padding: 16px 62px !important;
+  }
+ /*footer_top end*/
+}
+
+/*ExtraExtra  large devices (large desktops, 1400px and up)*/
+@media (min-width: 1400px) {}
